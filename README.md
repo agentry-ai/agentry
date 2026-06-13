@@ -30,20 +30,8 @@ separate repo.
 | `cmd/runtime` | In-container daemon every sandbox runs. HTTP API for the provisioner. |
 | `cmd/cli` | User-side CLI (formerly `xdp`). Talks MCP over stdio for AI clients. |
 | `pkg/` | Shared internal libraries. |
-| `docker/` | Dockerfiles for the runtime, provisioner, and bridge (demo) images. |
+| `docker/` | Dockerfiles for the runtime, provisioner, and bridge images. |
 | `docs/` | Architecture + deployment docs. |
-
-## Local dev
-
-Full stack orchestration lives in the sibling **agentry-app** repo:
-
-```bash
-cd ../agentry-app
-./agentry-studio/dev.sh install && ./agentry-studio/dev.sh up   # native
-./agentry-studio/dev.sh docker up                               # demo compose
-```
-
-Docs: `../agentry-app/architecture/agentry-app/05-local-dev/setup.md`
 
 ## Status
 
