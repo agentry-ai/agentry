@@ -2,8 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/agentry.iml" filepath="$PROJECT_DIR$/.idea/agentry.iml" />
-      <module fileurl="file://$PROJECT_DIR$/../agentry-app/.idea/agentry-app.iml" filepath="$PROJECT_DIR$/../agentry-app/.idea/agentry-app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/agentry.iml" filepath="$PROJECT_DIR$/agentry.iml" />
     </modules>
   </component>
 </project>
